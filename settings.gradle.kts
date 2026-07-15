@@ -21,4 +21,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "healthconnect"
 include(":app")
+include(":data:health")
  

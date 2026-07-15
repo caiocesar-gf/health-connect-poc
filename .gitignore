@@ -1,15 +1,60 @@
+# Gradle
+.gradle/
+**/build/
+gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Android Studio / IntelliJ IDEA
+.idea/
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+*.iws
+*.ipr
+out/
+captures/
+.navigation/
+*.hprof
+
+# Local config
 local.properties
+keystore.properties
+
+# Compiled / generated
+*.class
+*.dex
+*.apk
+*.aab
+*.aar
+*.ap_
+*.so
+!gradle/wrapper/gradle-wrapper.jar
+
+# ProGuard
+*.map
+
+# Test results & reports
+test-results/
+
+# Lint
+lint/intermediates/
+lint/generated/
+lint/outputs/
+lint/tmp/
+
+# NDK
+*.o
+*.a
+obj/
+.externalNativeBuild/
+.cxx/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Coverage
+*.ec
+*.exec
+jacoco/
